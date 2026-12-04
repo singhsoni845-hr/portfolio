@@ -12,8 +12,14 @@ No frameworks, no build step. Plain HTML, CSS, and a small amount of JavaScript.
 
 ```
 index.html                      Home
+about.html                      About
+experience.html                 Detailed roles and responsibilities
 services.html                   Services and pricing
-about.html                      About and experience
+showcase.html                   Work samples: lifecycle, pipeline, escalation, payroll
+notes.html                      Notes index
+notes/onboarding-checklist.html Onboarding note
+notes/pf-esi-calendar.html      PF/ESI note
+notes/msp-vendor-scorecard.html MSP vendor scorecard note
 work/onboarding-system.html     Case study 1
 work/hr-ops-audit.html          Case study 2
 work/msp-governance.html        Case study 3
@@ -73,6 +79,12 @@ The site uses these figures from the resume:
 Make sure each one is defensible before sharing the site with clients or employers.
 
 ---
+
+## Source material
+
+The detailed role responsibilities on `experience.html` are based on the candidate’s internal
+context notes. Those raw notes (`context.md`) and the working portfolio plan are excluded from the
+public repository.
 
 ## Local preview
 
