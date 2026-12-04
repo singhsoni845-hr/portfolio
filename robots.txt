@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://singhsoni845-hr.github.io/portfolio/sitemap.xml
